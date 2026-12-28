@@ -1,15 +1,29 @@
 {
+  "id": "/ai-lgs-kocu/",
   "name": "AI LGS Koçu | By MTE",
   "short_name": "AI LGS Koçu",
-  "start_url": "./index.html",
+  "description": "Kişisel yapay zeka destekli LGS çalışma, soru takibi ve deneme net hesaplama koçu.",
+  "start_url": "/ai-lgs-kocu/index.html",
+  "scope": "/ai-lgs-kocu/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#0b0f19",
   "theme_color": "#0b0f19",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
   "icons": [
     {
       "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
